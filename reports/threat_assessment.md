@@ -114,7 +114,7 @@ attack data.
 
 The flooding attacks were the clearest to detect. Modbus
 query flooding hammers the network with repeated requests
-and that shows up immediately in the inter-packet timing
+and that shows up immediately in the inter packet timing
 and function code frequency features. Normal polling is
 consistent and spaced out. Flooding traffic is not. The
 model flagged those captures without much trouble.
