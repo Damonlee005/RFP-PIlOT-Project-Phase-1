@@ -25,8 +25,7 @@ the technical side of how these protocols and systems work
 and the real world consequences when they do not. Most IT
 security problems result in data loss or downtime. OT security
 problems can result in physical damage, equipment failure, and
-in the worst cases direct harm to people. That asymmetry is
-what makes it worth understanding deeply.
+in the worst cases direct harm to people.
 
 Reading about the 2015 Ukraine power grid attack pushed me
 toward Modbus TCP specifically. The attackers moved through
