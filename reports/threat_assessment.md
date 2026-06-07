@@ -2,7 +2,7 @@
 ## Modbus TCP Anomaly Detection — Power Grid OT Environments
 **Author:** Damon Golliher
 **Date:** May 2026
-**Course Context:** Applied Cybersecurity — University of Tennessee, Knoxville
+University of Tennessee, Knoxville
 
 ---
 
